@@ -182,7 +182,8 @@ void student_AYATHUNNISA() {
 }
 
 void student_AZRA_RAHMAN() {
-    printf("AZRA RAHMAN is absent\n");
+    printf("AZRA RAHMAN is present\n");
+    printf("4JN25CS026\n");
 }
 
 void student_B_M_S_PRAJWAL() {
