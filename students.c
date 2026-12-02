@@ -20,6 +20,7 @@ int studentCount = 2;
 
 void displayStudents() {
     printf("\n--- Class Student Details (JNNCE) ---\n");
+    printf("\n=== JNNCE CSE 3rd Sem Student Directory ===\n");
     printf("%-15s %-20s %-10s %-5s\n", "USN", "Name", "Section", "CGPA");
     printf("------------------------------------------------------\n");
     for (int i = 0; i < studentCount; i++) {
